@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>개인정보처리방침 | Privacy Policy - Fire Gaze</title>
+  <style>
+    :root {
+      --bg: #14110f;
+      --card: #1f1a17;
+      --text: #f3ece6;
+      --muted: #b8aba0;
+      --accent: #ff8a3d;
+      --border: #332a24;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px 24px;
+    }
+    .lang-bar {
+      display: flex;
+      justify-content: flex-end;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .lang-btn {
+      background: transparent;
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .lang-btn.active {
+      background: var(--accent);
+      color: #14110f;
+      border-color: var(--accent);
+      font-weight: 600;
+    }
+    h1 {
+      margin: 0 0 6px;
+      font-size: 24px;
+      color: #ffffff;
+    }
+    .meta {
+      font-size: 13px;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin-top: 26px;
+      margin-bottom: 10px;
+      font-size: 18px;
+      color: var(--accent);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+    p, li {
+      font-size: 15px;
+      color: var(--text);
+    }
+    ul {
+      padding-left: 20px;
+      margin: 8px 0 14px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+    .notice {
+      background: rgba(255, 138, 61, 0.08);
+      border-left: 3px solid var(--accent);
+      padding: 12px 14px;
+      border-radius: 6px;
+      font-size: 14px;
+      margin: 16px 0;
+    }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="lang-bar">
+      <button class="lang-btn active" id="btn-ko" onclick="setLang('ko')">한국어</button>
+      <button class="lang-btn" id="btn-en" onclick="setLang('en')">English</button>
+    </div>
+
+    <!-- 한국어 -->
+    <section id="sec-ko">
+      <h1>불멍 (Fire Gaze) 개인정보처리방침</h1>
+      <div class="meta">시행일: 2026년 12월 4일 &nbsp;|&nbsp; 패키지명: com.jh.app.cherry.gaze.fire</div>
+
+      <p>
+        본 개인정보처리방침은 <strong>불멍 (Fire Gaze)</strong>(이하 "앱")이 사용자의 정보를 어떻게 처리하고 보호하는지 설명합니다.
+        개발자는 사용자의 개인정보를 소중하게 생각하며 관련 법령을 준수합니다.
+      </p>
+
+      <h2>1. 수집하는 개인정보 및 이용 목적</h2>
+      <p>
+        본 앱은 회원가입이나 로그인 기능이 없으며, 개발자가 이름, 이메일, 전화번호 등 사용자를 직접 식별할 수 있는 개인정보를 별도로 수집하거나 자체 서버에 저장하지 않습니다.
+      </p>
+      <p>
+        다만, 앱 내 무료 서비스 제공 및 광고 송출을 위해 아래와 같은 제3자 광고 SDK가 일부 기기 및 이용 정보를 자동으로 처리할 수 있습니다.
+      </p>
+      <ul>
+        <li><strong>광고 ID(Advertising ID) 및 기기 정보:</strong> 맞춤형 또는 비맞춤형 광고 제공, 광고 성과 측정, 부정 클릭 방지</li>
+        <li><strong>대략적인 위치 정보(IP 기반):</strong> 지역에 맞는 광고 제공 및 개인정보 동의(UMP) 대상 여부 확인</li>
+        <li><strong>앱 상호작용 및 진단 데이터:</strong> 광고 노출/클릭 기록, 앱 안정성 및 오류 분석</li>
+      </ul>
+
+      <h2>2. 기기 내 로컬 데이터 저장</h2>
+      <p>
+        본 앱은 사용자가 설정한 사운드 볼륨(장작 소리, 귀뚜라미, 바람, 빗소리, 배경 음악) 등의 환경 설정 값을 사용자의 기기 내부 저장소에만 저장합니다. 이 데이터는 외부 서버로 전송되지 않으며, 앱을 삭제하면 함께 삭제됩니다.
+      </p>
+
+      <h2>3. 제3자 서비스 (Google AdMob 및 UMP)</h2>
+      <p>
+        본 앱은 광고 게재를 위해 <strong>Google AdMob</strong>을 사용하며, 지역별 개인정보 보호 규정(GDPR 등) 준수를 위해 <strong>Google UMP(User Messaging Platform)</strong>를 통해 동의 여부를 관리합니다.
+      </p>
+      <ul>
+        <li>
+          Google 개인정보처리방침:
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+        </li>
+        <li>
+          Google의 파트너 사이트 및 앱 데이터 사용 방식:
+          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>
+        </li>
+      </ul>
+
+      <h2>4. 사용자의 권리 및 동의 철회 방법</h2>
+      <ul>
+        <li><strong>앱 내 설정:</strong> 해당 지역에서 동의 관리가 지원되는 경우, 앱 내 설정 화면의 <em>개인정보 설정</em> 메뉴에서 언제든지 광고 동의 설정을 변경하거나 철회할 수 있습니다.</li>
+        <li><strong>기기 설정:</strong> Android 기기의 <em>설정 &gt; Google &gt; 광고</em> 메뉴에서 광고 ID를 재설정하거나 삭제(맞춤형 광고 선택 해제)할 수 있습니다.</li>
+      </ul>
+
+      <h2>5. 아동의 개인정보 보호</h2>
+      <p>
+        본 앱은 만 13세(또는 해당 국가의 법정 연령) 미만 아동을 대상으로 하지 않으며, 아동의 개인정보를 고의로 수집하지 않습니다.
+      </p>
+
+      <h2>6. 개인정보처리방침의 변경</h2>
+      <p>
+        법령이나 서비스 변경 사항을 반영하기 위해 본 방침을 수정할 수 있으며, 변경 시 본 페이지를 통해 공지합니다.
+      </p>
+
+      <h2>7. 문의처</h2>
+      <p>
+        개인정보처리방침과 관련한 문의 사항이 있으시면 아래 이메일로 연락해 주세요.
+      </p>
+      <div class="notice">
+        개발자 이메일: <strong>go2play2@gmail.com</strong>
+      </div>
+    </section>
+
+    <!-- English -->
+    <section id="sec-en" class="hidden">
+      <h1>Privacy Policy - Fire Gaze</h1>
+      <div class="meta">Effective Date: December 4, 2026 &nbsp;|&nbsp; Package: com.jh.app.cherry.gaze.fire</div>
+
+      <p>
+        This Privacy Policy explains how <strong>Fire Gaze</strong> ("the App") handles and protects your information.
+      </p>
+
+      <h2>1. Information Collected and Purpose</h2>
+      <p>
+        The App does not require account registration or login, and the developer does not directly collect or store personally identifiable information such as your name, email address, or phone number on our own servers.
+      </p>
+      <p>
+        However, to provide the app for free and display advertisements, third-party SDKs integrated into the App may automatically process certain device and usage data:
+      </p>
+      <ul>
+        <li><strong>Advertising ID &amp; Device Information:</strong> Serving personalized or non-personalized ads, measuring ad performance, and preventing fraud.</li>
+        <li><strong>Approximate Location (IP-based):</strong> Delivering region-appropriate ads and determining applicable privacy consent requirements.</li>
+        <li><strong>App Interactions &amp; Diagnostics:</strong> Ad impressions/clicks, crash logs, and performance diagnostics.</li>
+      </ul>
+
+      <h2>2. Local Storage on Your Device</h2>
+      <p>
+        The App stores your sound mix preferences (such as fire crackling, cricket, wind, rain, and music volume levels) locally on your device only. This data is never transmitted to external servers and is removed when you uninstall the App.
+      </p>
+
+      <h2>3. Third-Party Services (Google AdMob &amp; UMP)</h2>
+      <p>
+        The App uses <strong>Google AdMob</strong> to display advertisements and <strong>Google User Messaging Platform (UMP)</strong> to manage user consent in accordance with regional privacy regulations.
+      </p>
+      <ul>
+        <li>
+          Google Privacy Policy:
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+        </li>
+        <li>
+          How Google uses information from sites or apps that use its services:
+          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>
+        </li>
+      </ul>
+
+      <h2>4. Your Rights &amp; Managing Consent</h2>
+      <ul>
+        <li><strong>In-App Privacy Settings:</strong> Where applicable, you can review or update your ad consent preferences anytime via the <em>Privacy settings</em> button on the App's setup screen.</li>
+        <li><strong>Device Settings:</strong> On Android, you can reset or delete your Advertising ID under <em>Settings &gt; Google &gt; Ads</em>.</li>
+      </ul>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        The App is not directed to children under the age of 13 (or the applicable age of digital consent in your jurisdiction), and we do not knowingly collect personal information from children.
+      </p>
+
+      <h2>6. Changes to This Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time. Any changes will be posted on this page with an updated effective date.
+      </p>
+
+      <h2>7. Contact Us</h2>
+      <p>
+        If you have any questions about this Privacy Policy, please contact us at:
+      </p>
+      <div class="notice">
+        Developer Email: <strong>go2play2@gmail.com</strong>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('sec-ko').classList.toggle('hidden', lang !== 'ko');
+      document.getElementById('sec-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-ko').classList.toggle('active', lang === 'ko');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    }
+  </script>
+</body>
+</html>
